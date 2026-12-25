@@ -48,5 +48,14 @@
     "lint": "eslint .",
     "preview": "expo export -p web && node scripts/build-preview.mjs"
   },
-  "private": true
+  "private": true,
+  "expo": {
+    "autolinking": {
+      "exclude": [
+        "react-native-reanimated",
+        "react-native-worklets",
+        "react-native-gesture-handler"
+      ]
+    }
+  }
 }

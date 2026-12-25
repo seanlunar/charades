@@ -18,7 +18,9 @@ Scan the QR code with Expo Go on an Android phone on the same Wi-Fi. If Expo Go 
 ## Build an APK on GitHub
 
 1. On GitHub, open **Actions**, choose **Build APK**, then **Run workflow**.
-2. When the run has a green tick, open it and download the APK under **Artifacts**. It is kept for 30 days.
+2. When the run has a green tick, open it and download an APK under **Artifacts**. Both are kept for 30 days.
+   - `malawi-charades-N.apk` is for most phones.
+   - `malawi-charades-N-older-phones.apk` is for phones that refuse the first one, including many low-cost phones.
 3. Open the file on an Android phone and allow the install when asked.
 
 This APK is signed with a shared test key, so it is for testing only. Google Play needs a separate build with your own key: keep that key out of this repository.
@@ -46,6 +48,10 @@ npm test
 npm run typecheck
 npm run lint
 ```
+
+## Libraries left out of the app
+
+`expo.autolinking.exclude` in `package.json` keeps Reanimated, Worklets and Gesture Handler out of the Android and iOS apps. Expo Router installs them, but no screen uses them and they add size and build time. Remove them from that list before using animations, gestures or a drawer menu that need them.
 
 ## Where things are
 

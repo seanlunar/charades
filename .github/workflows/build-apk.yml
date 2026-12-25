@@ -40,17 +40,43 @@ jobs:
           cache: gradle
 
       # Signed with the shared debug key from the Expo template: fine for testing, not accepted by Google Play.
-      # Only phone processors are built, which keeps the file small.
+      # One APK per processor type, with the native code compressed, keeps each download small.
       - name: Build
         working-directory: android
-        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=armeabi-v7a,arm64-v8a
+        run: |
+          mkdir -p ../apk
+          build() {
+            ./gradlew assembleRelease \
+              -PreactNativeArchitectures="$1" \
+              -Pexpo.useLegacyPackaging=true \
+              -Pexpo.gif.enabled=false \
+              -Pexpo.webp.enabled=false
+            mv app/build/outputs/apk/release/app-release.apk "../apk/$2"
+          }
+          build arm64-v8a "malawi-charades-${GITHUB_RUN_NUMBER}.apk"
+          build armeabi-v7a "malawi-charades-${GITHUB_RUN_NUMBER}-older-phones.apk"
 
-      - name: Name the file
-        run: mv android/app/build/outputs/apk/release/app-release.apk "malawi-charades-${GITHUB_RUN_NUMBER}.apk"
+      - name: Show what takes the space
+        continue-on-error: true
+        working-directory: apk
+        run: |
+          for f in *.apk; do
+            ls -l "$f"
+            unzip -l "$f" | grep '/lib.*[.]so$' | awk '{ print $4 }' | cut -d/ -f2 | sort | uniq -c
+            unzip -v "$f" | sort -k3 -n -r | head -n 15
+          done
+
+      # Unzipped uploads take one file each.
+      - uses: actions/upload-artifact@v7
+        with:
+          path: apk/malawi-charades-${{ github.run_number }}.apk
+          archive: false
+          if-no-files-found: error
+          retention-days: 30
 
       - uses: actions/upload-artifact@v7
         with:
-          path: malawi-charades-*.apk
+          path: apk/malawi-charades-${{ github.run_number }}-older-phones.apk
           archive: false
           if-no-files-found: error
           retention-days: 30
