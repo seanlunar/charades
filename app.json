@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Malawi Charades",
+    "slug": "charades",
+    "scheme": "charades",
+    "version": "0.1.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFB51F",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zaktechmw.charades"
+    },
+    "android": {
+      "package": "com.zaktechmw.charades",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFB51F",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "asyncRoutes": false
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Tilting the phone marks a word as correct or passed."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFB51F",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180
+        }
+      ]
+    ]
+  }
+}

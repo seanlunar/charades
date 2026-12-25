@@ -1,0 +1,117 @@
+import { describe, expect, it } from 'vitest';
+import data from '../data/words.json';
+import { DECKS, MIX_ID, deckWords } from '../data/decks';
+import { fitText } from './fitText';
+import { currentRound, currentTeam, finishTurn, isLastTurn, ranking, type Match } from './match';
+import { TiltDetector } from './tilt';
+import { drawWord, wordText, type Word } from './words';
+
+const at = (deg: number) => ({ x: Math.cos((deg * Math.PI) / 180), y: 0, z: Math.sin((deg * Math.PI) / 180) });
+const hold = (d: TiltDetector, deg: number, samples = 12) => {
+  const actions = [];
+  for (let i = 0; i < samples; i++) {
+    const a = d.feed(at(deg));
+    if (a) actions.push(a);
+  }
+  return actions;
+};
+const ready = (rest = 0) => {
+  const d = new TiltDetector();
+  hold(d, rest);
+  d.calibrate();
+  hold(d, rest);
+  return d;
+};
+
+describe('tilt', () => {
+  it('reads down as correct and up as pass', () => {
+    const d = ready();
+    expect(hold(d, -70)).toEqual(['correct']);
+    hold(d, 0);
+    expect(hold(d, 70)).toEqual(['pass']);
+  });
+  it('counts one nod once, however long it is held', () => expect(hold(ready(), -80, 100)).toEqual(['correct']));
+  it('needs the phone back upright before the next tilt', () => {
+    const d = ready();
+    hold(d, -80);
+    hold(d, -35);
+    expect(hold(d, -80)).toEqual([]);
+    hold(d, 0);
+    expect(hold(d, -80)).toEqual(['correct']);
+  });
+  it('registers 20 tilts in a row', () => {
+    const d = ready(10);
+    let n = 0;
+    for (let i = 0; i < 20; i++) {
+      n += hold(d, i % 2 ? 75 : -60).length;
+      hold(d, 10);
+    }
+    expect(n).toBe(20);
+  });
+  it('ignores small movements around a leaning rest position', () => {
+    const d = ready(20);
+    expect([...hold(d, 45), ...hold(d, -5), ...hold(d, 20)]).toEqual([]);
+  });
+  it('does not score a phone picked up from a table', () => {
+    const d = new TiltDetector();
+    hold(d, 90);
+    d.calibrate();
+    expect([...hold(d, 90), ...hold(d, 0)]).toEqual([]);
+  });
+  it('ignores a single jolt', () => {
+    const d = ready();
+    expect(d.feed(at(-80))).toBeNull();
+    expect(hold(d, 0)).toEqual([]);
+  });
+});
+
+describe('words', () => {
+  const words: Word[] = ['a', 'b', 'c'].map((id) => ({ id, en: id, act: true }));
+  it('prefers words not seen in earlier rounds', () => {
+    expect(drawWord(words, new Set(['a', 'c']), new Set())).toEqual({ word: words[1], restarted: false });
+  });
+  it('restarts a finished deck without repeating a word in the round', () => {
+    const d = drawWord(words, new Set(['a', 'b', 'c']), new Set(['a', 'b']));
+    expect(d).toEqual({ word: words[2], restarted: true });
+  });
+  it('ends when the round has used every word', () => expect(drawWord(words, new Set(), new Set(['a', 'b', 'c']))).toBeNull());
+  it('shows one line when both languages match, and falls back to English', () => {
+    expect(wordText({ id: 'x', en: 'Nsima', ny: 'nsima', act: false }, 'ny')).toEqual({ main: 'Nsima' });
+    expect(wordText({ id: 'x', en: 'chess', act: true }, 'ny')).toEqual({ main: 'chess' });
+    expect(wordText({ id: 'x', en: 'goat', ny: 'mbuzi', act: true }, 'ny')).toEqual({ main: 'mbuzi', other: 'goat' });
+  });
+});
+
+describe('match', () => {
+  it('takes teams in turn, then ranks them with ties', () => {
+    let m: Match = { deckId: 'food', mode: 'describe', seconds: 60, rounds: 2, turn: 0, teams: ['A', 'B', 'C'].map((name) => ({ name, scores: [] })) };
+    [3, 5, 1, 4, 2, 0].forEach((points, i) => {
+      expect(currentTeam(m)?.name).toBe('ABC'[i % 3]);
+      expect(currentRound(m)).toBe(i < 3 ? 1 : 2);
+      expect(isLastTurn(m)).toBe(i === 5);
+      m = finishTurn(m, Array.from({ length: 6 }, (_, n) => ({ id: `${n}`, correct: n < points })));
+    });
+    expect(ranking(m.teams).map((r) => [r.team.name, r.points, r.place])).toEqual([['A', 7, 1], ['B', 7, 1], ['C', 1, 3]]);
+  });
+  it('never ends quick play', () => {
+    const m: Match = { deckId: 'food', mode: 'describe', seconds: 60, rounds: 1, turn: 0, teams: [] };
+    expect(isLastTurn(m)).toBe(false);
+    expect(finishTurn(m, []).turn).toBe(1);
+  });
+});
+
+describe('decks', () => {
+  it('has words for every deck, and the mix holds them all', () => {
+    for (const d of DECKS) expect(deckWords(d.id, 'describe').length).toBeGreaterThan(0);
+    expect(deckWords(MIX_ID, 'describe')).toHaveLength(Object.values(data).flat().length);
+  });
+  it('only uses actable words when acting', () => expect(deckWords(MIX_ID, 'act').every((w) => w.act)).toBe(true));
+});
+
+describe('fitText', () => {
+  it('shrinks for long words and never breaks them', () => {
+    const size = fitText('hippopotamus', 600, 300);
+    expect(12 * size * 0.8).toBeLessThanOrEqual(600);
+    expect(fitText('goat', 600, 300)).toBeGreaterThan(size);
+  });
+});
