@@ -15,6 +15,14 @@ npx expo start
 
 Scan the QR code with Expo Go on an Android phone on the same Wi-Fi. If Expo Go says it does not support SDK 58, make an installable build instead: `npx eas-cli@latest build --platform android --profile preview` (needs a free Expo account).
 
+## Build an APK on GitHub
+
+1. On GitHub, open **Actions**, choose **Build APK**, then **Run workflow**.
+2. When the run has a green tick, open it and download the APK under **Artifacts**. It is kept for 30 days.
+3. Open the file on an Android phone and allow the install when asked.
+
+This APK is signed with a shared test key, so it is for testing only. Google Play needs a separate build with your own key: keep that key out of this repository.
+
 ## Change the words
 
 Edit `data/words.csv`, then run `npm run decks`.

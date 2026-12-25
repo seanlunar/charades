@@ -1,0 +1,56 @@
+name: Build APK
+
+# Run it from the Actions tab: Build APK > Run workflow.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm test
+
+      - name: Generate the Android project
+        run: npx expo prebuild --platform android --no-install
+        env:
+          CI: 1
+
+      # After prebuild, because the Gradle cache is keyed on the generated files.
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+
+      # Signed with the shared debug key from the Expo template: fine for testing, not accepted by Google Play.
+      # Only phone processors are built, which keeps the file small.
+      - name: Build
+        working-directory: android
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=armeabi-v7a,arm64-v8a
+
+      - name: Name the file
+        run: mv android/app/build/outputs/apk/release/app-release.apk "malawi-charades-${GITHUB_RUN_NUMBER}.apk"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          path: malawi-charades-*.apk
+          archive: false
+          if-no-files-found: error
+          retention-days: 30
