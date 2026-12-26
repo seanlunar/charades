@@ -1,7 +1,7 @@
 // Turns data/words.csv into src/data/words.json. Run with: npm run decks
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const DECKS = ['food', 'animals', 'places', 'daily', 'culture', 'famous', 'jobs', 'things', 'funny', 'later'];
+const DECKS = ['food', 'animals', 'places', 'daily', 'culture', 'famous', 'jobs', 'things', 'funny', 'bible', 'later'];
 const STATUSES = ['use', 'hold', 'later', 'cut'];
 
 function parseCsv(text) {

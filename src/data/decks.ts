@@ -3,7 +3,7 @@ import type { Mode } from '../game/match';
 import type { Word } from '../game/words';
 
 export type Motif = 'rings' | 'diamonds' | 'waves' | 'leaves' | 'zigzag';
-export type Deck = { id: string; ny: string; en: string; color: string; print: string; text: string; motif: Motif };
+export type Deck = { id: string; ny: string; en: string; color: string; print: string; text: string; motif: Motif; /** Left out of "Everything mixed", so players choose it on purpose. */ separate?: boolean };
 
 const WHITE = '#FFFFFF';
 const INK = '#1C1210';
@@ -18,6 +18,7 @@ export const DECKS: Deck[] = [
   { id: 'jobs', ny: 'Ntchito ndi masewera', en: 'Jobs and sports', color: '#0B7A7A', print: '#2A9B9B', text: WHITE, motif: 'diamonds' },
   { id: 'things', ny: 'Zinthu', en: 'Things around us', color: '#F47B20', print: '#FF9C50', text: INK, motif: 'zigzag' },
   { id: 'funny', ny: 'Zoseketsa', en: 'Funny moments and feelings', color: '#C5D62B', print: '#DCEA5E', text: INK, motif: 'waves' },
+  { id: 'bible', ny: 'Baibulo', en: 'Bible', color: '#8A1538', print: '#AE3459', text: WHITE, motif: 'leaves', separate: true },
 ];
 
 export const MIX_ID = 'mix';
@@ -28,7 +29,7 @@ const byDeck: Record<string, Word[]> = words;
 export const getDeck = (id: string) => DECKS.find((d) => d.id === id) ?? MIX;
 
 export function deckWords(id: string, mode: Mode): Word[] {
-  const all = id === MIX_ID ? DECKS.flatMap((d) => byDeck[d.id] ?? []) : (byDeck[id] ?? []);
+  const all = id === MIX_ID ? DECKS.filter((d) => !d.separate).flatMap((d) => byDeck[d.id] ?? []) : (byDeck[id] ?? []);
   return mode === 'act' ? all.filter((w) => w.act) : all;
 }
 

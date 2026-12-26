@@ -117,7 +117,9 @@ describe('match', () => {
 describe('decks', () => {
   it('has words for every deck, and the mix holds them all', () => {
     for (const d of DECKS) expect(deckWords(d.id, 'describe').length).toBeGreaterThan(0);
-    expect(deckWords(MIX_ID, 'describe')).toHaveLength(Object.values(data).flat().length);
+    const { bible, ...rest } = data;
+    expect(deckWords(MIX_ID, 'describe')).toHaveLength(Object.values(rest).flat().length);
+    expect(deckWords('bible', 'describe')).toHaveLength(bible.length);
   });
   it('only uses actable words when acting', () => expect(deckWords(MIX_ID, 'act').every((w) => w.act)).toBe(true));
 });

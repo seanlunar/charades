@@ -2280,5 +2280,413 @@
    "en": "pretending you have no change",
    "act": true
   }
+ ],
+ "bible": [
+  {
+   "id": "bible-001",
+   "en": "Adam",
+   "ny": "Adamu",
+   "act": false
+  },
+  {
+   "id": "bible-002",
+   "en": "Eve",
+   "ny": "Hava",
+   "act": false
+  },
+  {
+   "id": "bible-003",
+   "en": "Noah",
+   "ny": "Nowa",
+   "act": false
+  },
+  {
+   "id": "bible-004",
+   "en": "Abraham",
+   "ny": "Abrahamu",
+   "act": false
+  },
+  {
+   "id": "bible-005",
+   "en": "Sarah",
+   "ny": "Sara",
+   "act": false
+  },
+  {
+   "id": "bible-006",
+   "en": "Isaac",
+   "ny": "Isake",
+   "act": false
+  },
+  {
+   "id": "bible-007",
+   "en": "Jacob",
+   "ny": "Yakobo",
+   "act": false
+  },
+  {
+   "id": "bible-008",
+   "en": "Joseph",
+   "ny": "Yosefe",
+   "act": false
+  },
+  {
+   "id": "bible-009",
+   "en": "Moses",
+   "ny": "Mose",
+   "act": false
+  },
+  {
+   "id": "bible-010",
+   "en": "Pharaoh",
+   "ny": "Farao",
+   "act": false
+  },
+  {
+   "id": "bible-011",
+   "en": "Joshua",
+   "ny": "Yoswa",
+   "act": false
+  },
+  {
+   "id": "bible-012",
+   "en": "Samson",
+   "ny": "Samsoni",
+   "act": false
+  },
+  {
+   "id": "bible-013",
+   "en": "Delilah",
+   "ny": "Delila",
+   "note": "Had Samson’s hair cut off",
+   "act": false
+  },
+  {
+   "id": "bible-014",
+   "en": "Ruth",
+   "ny": "Rute",
+   "act": false
+  },
+  {
+   "id": "bible-015",
+   "en": "Samuel",
+   "ny": "Samueli",
+   "act": false
+  },
+  {
+   "id": "bible-016",
+   "en": "David",
+   "ny": "Davide",
+   "act": false
+  },
+  {
+   "id": "bible-017",
+   "en": "Goliath",
+   "ny": "Goliati",
+   "act": false
+  },
+  {
+   "id": "bible-018",
+   "en": "King Solomon",
+   "ny": "Mfumu Solomo",
+   "act": false
+  },
+  {
+   "id": "bible-019",
+   "en": "Elijah",
+   "ny": "Eliya",
+   "act": false
+  },
+  {
+   "id": "bible-020",
+   "en": "Queen Esther",
+   "ny": "Mfumukazi Estere",
+   "act": false
+  },
+  {
+   "id": "bible-021",
+   "en": "Job",
+   "ny": "Yobu",
+   "act": false
+  },
+  {
+   "id": "bible-022",
+   "en": "Daniel",
+   "ny": "Danieli",
+   "act": false
+  },
+  {
+   "id": "bible-023",
+   "en": "Jonah",
+   "ny": "Yona",
+   "act": false
+  },
+  {
+   "id": "bible-024",
+   "en": "Mary",
+   "ny": "Mariya",
+   "act": false
+  },
+  {
+   "id": "bible-025",
+   "en": "John the Baptist",
+   "ny": "Yohane Mbatizi",
+   "act": false
+  },
+  {
+   "id": "bible-026",
+   "en": "Peter",
+   "ny": "Petro",
+   "act": false
+  },
+  {
+   "id": "bible-027",
+   "en": "Paul",
+   "ny": "Paulo",
+   "act": false
+  },
+  {
+   "id": "bible-028",
+   "en": "Judas Iscariot",
+   "ny": "Yudasi Isikariote",
+   "act": false
+  },
+  {
+   "id": "bible-029",
+   "en": "Thomas",
+   "ny": "Tomasi",
+   "note": "The disciple who doubted",
+   "act": false
+  },
+  {
+   "id": "bible-030",
+   "en": "Zacchaeus",
+   "ny": "Zakeyu",
+   "note": "Climbed a tree to see Jesus",
+   "act": false
+  },
+  {
+   "id": "bible-031",
+   "en": "Lazarus",
+   "ny": "Lazaro",
+   "act": false
+  },
+  {
+   "id": "bible-032",
+   "en": "King Herod",
+   "ny": "Mfumu Herode",
+   "act": false
+  },
+  {
+   "id": "bible-033",
+   "en": "Pontius Pilate",
+   "ny": "Pontiyo Pilato",
+   "note": "Roman governor who tried Jesus",
+   "act": false
+  },
+  {
+   "id": "bible-034",
+   "en": "Garden of Eden",
+   "ny": "Munda wa Edeni",
+   "act": false
+  },
+  {
+   "id": "bible-035",
+   "en": "Bethlehem",
+   "ny": "Betelehemu",
+   "act": false
+  },
+  {
+   "id": "bible-036",
+   "en": "Red Sea",
+   "ny": "Nyanja Yofiira",
+   "act": false
+  },
+  {
+   "id": "bible-037",
+   "en": "Jericho",
+   "ny": "Yeriko",
+   "act": false
+  },
+  {
+   "id": "bible-038",
+   "en": "the Psalms",
+   "ny": "Masalimo",
+   "act": false
+  },
+  {
+   "id": "bible-039",
+   "en": "the Ten Commandments",
+   "ny": "Malamulo Khumi",
+   "act": false
+  },
+  {
+   "id": "bible-040",
+   "en": "Christmas",
+   "ny": "Khirisimasi",
+   "act": false
+  },
+  {
+   "id": "bible-041",
+   "en": "Easter",
+   "ny": "Pasaka",
+   "act": false
+  },
+  {
+   "id": "bible-042",
+   "en": "building the ark",
+   "ny": "kumanga chingalawa",
+   "act": true
+  },
+  {
+   "id": "bible-043",
+   "en": "the animals entering the ark",
+   "act": true
+  },
+  {
+   "id": "bible-044",
+   "en": "the Tower of Babel",
+   "ny": "Nsanja ya Babeli",
+   "act": true
+  },
+  {
+   "id": "bible-045",
+   "en": "Joseph's coat of many colours",
+   "act": true
+  },
+  {
+   "id": "bible-046",
+   "en": "baby Moses in the basket",
+   "act": true
+  },
+  {
+   "id": "bible-047",
+   "en": "the burning bush",
+   "act": true
+  },
+  {
+   "id": "bible-048",
+   "en": "crossing the Red Sea",
+   "ny": "kuoloka Nyanja Yofiira",
+   "act": true
+  },
+  {
+   "id": "bible-049",
+   "en": "manna falling from heaven",
+   "note": "Food for Israel in the desert",
+   "act": true
+  },
+  {
+   "id": "bible-050",
+   "en": "the walls of Jericho falling",
+   "act": true
+  },
+  {
+   "id": "bible-051",
+   "en": "David fighting Goliath",
+   "ny": "Davide akumenyana ndi Goliati",
+   "act": true
+  },
+  {
+   "id": "bible-052",
+   "en": "Daniel in the lions' den",
+   "ny": "Danieli m'dzenje la mikango",
+   "act": true
+  },
+  {
+   "id": "bible-053",
+   "en": "Jonah swallowed by a big fish",
+   "ny": "Yona atamezedwa ndi chinsomba",
+   "act": true
+  },
+  {
+   "id": "bible-054",
+   "en": "the wise men following a star",
+   "act": true
+  },
+  {
+   "id": "bible-055",
+   "en": "shepherds watching their sheep",
+   "act": true
+  },
+  {
+   "id": "bible-056",
+   "en": "turning water into wine",
+   "ny": "kusandutsa madzi kukhala vinyo",
+   "act": true
+  },
+  {
+   "id": "bible-057",
+   "en": "feeding five thousand people",
+   "act": true
+  },
+  {
+   "id": "bible-058",
+   "en": "walking on water",
+   "ny": "kuyenda pamadzi",
+   "act": true
+  },
+  {
+   "id": "bible-059",
+   "en": "the prodigal son coming home",
+   "act": true
+  },
+  {
+   "id": "bible-060",
+   "en": "the Good Samaritan",
+   "ny": "Msamariya Wachifundo",
+   "act": true
+  },
+  {
+   "id": "bible-061",
+   "en": "washing the disciples' feet",
+   "act": true
+  },
+  {
+   "id": "bible-062",
+   "en": "the Last Supper",
+   "act": true
+  },
+  {
+   "id": "bible-063",
+   "en": "a rooster crowing three times",
+   "act": true
+  },
+  {
+   "id": "bible-064",
+   "en": "an angel",
+   "ny": "mngelo",
+   "act": true
+  },
+  {
+   "id": "bible-065",
+   "en": "baptism",
+   "ny": "ubatizo",
+   "act": true
+  },
+  {
+   "id": "bible-066",
+   "en": "praying",
+   "ny": "kupemphera",
+   "act": true
+  },
+  {
+   "id": "bible-067",
+   "en": "fasting",
+   "ny": "kusala kudya",
+   "act": true
+  },
+  {
+   "id": "bible-068",
+   "en": "giving an offering",
+   "ny": "kupereka chopereka",
+   "act": true
+  },
+  {
+   "id": "bible-069",
+   "en": "preaching a sermon",
+   "ny": "kulalikira",
+   "act": true
+  }
  ]
 }

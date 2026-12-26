@@ -32,7 +32,7 @@ Edit `data/words.csv`, then run `npm run decks`.
 | Column | Meaning |
 | --- | --- |
 | `id` | Never reuse or change one: phones remember seen words by id |
-| `deck` | food, animals, places, daily, culture, famous, jobs, things or funny |
+| `deck` | food, animals, places, daily, culture, famous, jobs, things, funny or bible |
 | `en`, `ny` | English and Chichewa. `ny` may be empty |
 | `ny_source` | `supplied` came with the original list, `draft` still needs a fluent speaker to check it, `checked` has been checked |
 | `note` | Optional meaning, shown after the round |
