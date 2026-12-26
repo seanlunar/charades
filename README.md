@@ -37,7 +37,7 @@ Edit `data/words.csv`, then run `npm run decks`.
 | `ny_source` | `supplied` came with the original list, `draft` still needs a fluent speaker to check it, `checked` has been checked |
 | `note` | Optional meaning, shown after the round |
 | `act` | `yes` if the word can be acted without talking |
-| `status` | `use` is in the game, `hold` needs a decision, `later` is for a bonus deck |
+| `status` | `use` is in the game, `hold` needs a decision, `later` is for a bonus deck, `cut` was too much like another word |
 
 Menu text is in `src/i18n.ts`. Its Chichewa is also a draft.
 

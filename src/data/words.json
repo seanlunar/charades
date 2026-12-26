@@ -102,6 +102,146 @@
    "id": "food-019",
    "en": "tomato relish",
    "act": false
+  },
+  {
+   "id": "food-020",
+   "en": "usipa",
+   "ny": "usipa",
+   "note": "Small lake fish, often dried",
+   "act": false
+  },
+  {
+   "id": "food-021",
+   "en": "okra",
+   "ny": "therere",
+   "act": false
+  },
+  {
+   "id": "food-022",
+   "en": "porridge",
+   "ny": "phala",
+   "act": false
+  },
+  {
+   "id": "food-023",
+   "en": "eggs",
+   "ny": "mazira",
+   "act": false
+  },
+  {
+   "id": "food-024",
+   "en": "mango",
+   "ny": "mango",
+   "act": false
+  },
+  {
+   "id": "food-025",
+   "en": "bananas",
+   "ny": "nthochi",
+   "act": false
+  },
+  {
+   "id": "food-026",
+   "en": "sugar cane",
+   "ny": "nzimbe",
+   "act": false
+  },
+  {
+   "id": "food-027",
+   "en": "avocado",
+   "ny": "peyala",
+   "act": false
+  },
+  {
+   "id": "food-028",
+   "en": "pumpkin",
+   "ny": "dzungu",
+   "act": false
+  },
+  {
+   "id": "food-029",
+   "en": "baobab fruit",
+   "ny": "malambe",
+   "act": false
+  },
+  {
+   "id": "food-030",
+   "en": "bread",
+   "ny": "buledi",
+   "act": false
+  },
+  {
+   "id": "food-031",
+   "en": "chips",
+   "ny": "tchipisi",
+   "act": false
+  },
+  {
+   "id": "food-032",
+   "en": "pigeon peas",
+   "ny": "nandolo",
+   "act": false
+  },
+  {
+   "id": "food-033",
+   "en": "cowpeas",
+   "ny": "khobwe",
+   "act": false
+  },
+  {
+   "id": "food-034",
+   "en": "mbalagha",
+   "ny": "mbalagha",
+   "note": "Banana dish from Karonga",
+   "act": false
+  },
+  {
+   "id": "food-035",
+   "en": "futali",
+   "ny": "futali",
+   "note": "Cassava or sweet potato cooked with groundnut flour",
+   "act": false
+  },
+  {
+   "id": "food-036",
+   "en": "flying termites",
+   "ny": "ngumbi",
+   "act": false
+  },
+  {
+   "id": "food-037",
+   "en": "roasted mice",
+   "ny": "mbewa",
+   "act": false
+  },
+  {
+   "id": "food-038",
+   "en": "honey",
+   "ny": "uchi",
+   "act": false
+  },
+  {
+   "id": "food-039",
+   "en": "guava",
+   "ny": "gwafa",
+   "act": false
+  },
+  {
+   "id": "food-040",
+   "en": "samosa",
+   "ny": "samusa",
+   "act": false
+  },
+  {
+   "id": "food-041",
+   "en": "popcorn",
+   "act": false
+  },
+  {
+   "id": "food-042",
+   "en": "pawpaw",
+   "ny": "papaya",
+   "act": false
   }
  ],
  "animals": [
@@ -223,6 +363,150 @@
    "id": "animals-020",
    "en": "mosquito",
    "ny": "udzudzu",
+   "act": true
+  },
+  {
+   "id": "animals-021",
+   "en": "sheep",
+   "ny": "nkhosa",
+   "act": true
+  },
+  {
+   "id": "animals-022",
+   "en": "horse",
+   "ny": "kavalo",
+   "act": true
+  },
+  {
+   "id": "animals-023",
+   "en": "zebra",
+   "ny": "mbidzi",
+   "act": true
+  },
+  {
+   "id": "animals-024",
+   "en": "buffalo",
+   "ny": "njati",
+   "act": true
+  },
+  {
+   "id": "animals-025",
+   "en": "leopard",
+   "ny": "nyalugwe",
+   "act": true
+  },
+  {
+   "id": "animals-026",
+   "en": "hyena",
+   "ny": "fisi",
+   "act": true
+  },
+  {
+   "id": "animals-027",
+   "en": "giraffe",
+   "ny": "kadyamsonga",
+   "act": true
+  },
+  {
+   "id": "animals-028",
+   "en": "rhinoceros",
+   "ny": "chipembere",
+   "act": true
+  },
+  {
+   "id": "animals-029",
+   "en": "warthog",
+   "ny": "njiri",
+   "act": true
+  },
+  {
+   "id": "animals-030",
+   "en": "tortoise",
+   "ny": "kamba",
+   "act": true
+  },
+  {
+   "id": "animals-031",
+   "en": "chameleon",
+   "ny": "nanzikambe",
+   "act": true
+  },
+  {
+   "id": "animals-032",
+   "en": "lizard",
+   "ny": "buluzi",
+   "act": true
+  },
+  {
+   "id": "animals-033",
+   "en": "rat",
+   "ny": "khoswe",
+   "act": true
+  },
+  {
+   "id": "animals-034",
+   "en": "bat",
+   "ny": "mleme",
+   "act": true
+  },
+  {
+   "id": "animals-035",
+   "en": "owl",
+   "ny": "kadzidzi",
+   "act": true
+  },
+  {
+   "id": "animals-036",
+   "en": "ostrich",
+   "ny": "nthiwatiwa",
+   "act": true
+  },
+  {
+   "id": "animals-037",
+   "en": "bee",
+   "ny": "njuchi",
+   "act": true
+  },
+  {
+   "id": "animals-038",
+   "en": "butterfly",
+   "ny": "gulugufe",
+   "act": true
+  },
+  {
+   "id": "animals-039",
+   "en": "spider",
+   "ny": "kangaude",
+   "act": true
+  },
+  {
+   "id": "animals-040",
+   "en": "snail",
+   "ny": "nkhono",
+   "act": true
+  },
+  {
+   "id": "animals-041",
+   "en": "crab",
+   "ny": "nkhanu",
+   "act": true
+  },
+  {
+   "id": "animals-042",
+   "en": "grasshopper",
+   "ny": "chiwala",
+   "act": true
+  },
+  {
+   "id": "animals-043",
+   "en": "eagle",
+   "ny": "chiwombankhanga",
+   "act": true
+  },
+  {
+   "id": "animals-044",
+   "en": "ants",
+   "ny": "nyerere",
    "act": true
   }
  ],
@@ -372,16 +656,6 @@
    "act": true
   },
   {
-   "id": "places-030",
-   "en": "police vehicle",
-   "act": true
-  },
-  {
-   "id": "places-031",
-   "en": "pickup truck",
-   "act": true
-  },
-  {
    "id": "places-032",
    "en": "lorry",
    "ny": "lole",
@@ -406,25 +680,60 @@
    "act": true
   },
   {
-   "id": "places-036",
-   "en": "sailboat",
-   "act": true
-  },
-  {
    "id": "places-037",
    "en": "wheelbarrow",
    "ny": "wilibala",
    "act": true
   },
   {
-   "id": "places-038",
-   "en": "hand-pulled cart",
-   "act": true
-  },
-  {
    "id": "places-039",
    "en": "fuel tanker",
    "act": true
+  },
+  {
+   "id": "places-040",
+   "en": "Karonga",
+   "act": false
+  },
+  {
+   "id": "places-041",
+   "en": "Likoma Island",
+   "act": false
+  },
+  {
+   "id": "places-042",
+   "en": "Majete Wildlife Reserve",
+   "act": false
+  },
+  {
+   "id": "places-043",
+   "en": "Shire River",
+   "act": false
+  },
+  {
+   "id": "places-044",
+   "en": "Livingstonia",
+   "act": false
+  },
+  {
+   "id": "places-045",
+   "en": "Kasungu",
+   "act": false
+  },
+  {
+   "id": "places-046",
+   "en": "Nkhoma",
+   "act": false
+  },
+  {
+   "id": "places-047",
+   "en": "Lake Chilwa",
+   "act": false
+  },
+  {
+   "id": "places-048",
+   "en": "Mua Mission",
+   "act": false
   }
  ],
  "daily": [
@@ -483,12 +792,6 @@
    "act": true
   },
   {
-   "id": "daily-010",
-   "en": "boarding a minibus",
-   "ny": "kukwera minibasi",
-   "act": true
-  },
-  {
    "id": "daily-011",
    "en": "bargaining over tomatoes",
    "ny": "kunenerera tomato",
@@ -516,18 +819,6 @@
    "id": "daily-015",
    "en": "washing a car",
    "ny": "kutsuka galimoto",
-   "act": true
-  },
-  {
-   "id": "daily-016",
-   "en": "carrying a bucket on your head",
-   "ny": "kusenza chidebe pamutu",
-   "act": true
-  },
-  {
-   "id": "daily-017",
-   "en": "greeting neighbours",
-   "ny": "kupereka moni kwa oyandikana nawo",
    "act": true
   },
   {
@@ -589,11 +880,6 @@
    "act": true
   },
   {
-   "id": "daily-028",
-   "en": "school assembly",
-   "act": true
-  },
-  {
    "id": "daily-029",
    "en": "head teacher giving a speech",
    "act": true
@@ -602,11 +888,6 @@
    "id": "daily-030",
    "en": "borrowing a pen",
    "ny": "kubwereka cholembera",
-   "act": true
-  },
-  {
-   "id": "daily-031",
-   "en": "copying notes",
    "act": true
   },
   {
@@ -671,12 +952,6 @@
    "act": true
   },
   {
-   "id": "daily-043",
-   "en": "drying maize",
-   "ny": "kuyanika chimanga",
-   "act": true
-  },
-  {
    "id": "daily-044",
    "en": "sorting beans",
    "ny": "kusankha nyemba",
@@ -686,12 +961,6 @@
    "id": "daily-045",
    "en": "milking a cow",
    "ny": "kukama ng'ombe",
-   "act": true
-  },
-  {
-   "id": "daily-046",
-   "en": "feeding goats",
-   "ny": "kudyetsa mbuzi",
    "act": true
   },
   {
@@ -708,17 +977,6 @@
   {
    "id": "daily-049",
    "en": "digging ridges",
-   "act": true
-  },
-  {
-   "id": "daily-050",
-   "en": "planting groundnuts",
-   "ny": "kubzala mtedza",
-   "act": true
-  },
-  {
-   "id": "daily-051",
-   "en": "harvesting cassava",
    "act": true
   },
   {
@@ -739,12 +997,6 @@
    "act": true
   },
   {
-   "id": "daily-055",
-   "en": "fishing in a lake",
-   "ny": "kusodza nsomba m'nyanja",
-   "act": true
-  },
-  {
    "id": "daily-056",
    "en": "building a chicken coop",
    "ny": "kumanga khola la nkhuku",
@@ -754,6 +1006,42 @@
    "id": "daily-057",
    "en": "chasing birds from a field",
    "ny": "kuthamangitsa mbalame m'munda",
+   "act": true
+  },
+  {
+   "id": "daily-058",
+   "en": "brushing your teeth",
+   "ny": "kutsuka mano",
+   "act": true
+  },
+  {
+   "id": "daily-059",
+   "en": "bathing a baby",
+   "ny": "kusambitsa mwana",
+   "act": true
+  },
+  {
+   "id": "daily-060",
+   "en": "ironing clothes",
+   "ny": "kusita zovala",
+   "act": true
+  },
+  {
+   "id": "daily-061",
+   "en": "lighting a fire",
+   "ny": "kuyatsa moto",
+   "act": true
+  },
+  {
+   "id": "daily-062",
+   "en": "washing dishes",
+   "ny": "kutsuka mbale",
+   "act": true
+  },
+  {
+   "id": "daily-063",
+   "en": "buying airtime",
+   "ny": "kugula mayunitsi",
    "act": true
   }
  ],
@@ -774,23 +1062,8 @@
    "act": true
   },
   {
-   "id": "culture-004",
-   "en": "a wedding band",
-   "act": true
-  },
-  {
-   "id": "culture-005",
-   "en": "a village choir",
-   "act": true
-  },
-  {
    "id": "culture-006",
    "en": "playing the bangwe",
-   "act": true
-  },
-  {
-   "id": "culture-007",
-   "en": "playing the ngoma",
    "act": true
   },
   {
@@ -814,29 +1087,8 @@
    "act": true
   },
   {
-   "id": "culture-012",
-   "en": "a live gospel concert",
-   "act": true
-  },
-  {
-   "id": "culture-013",
-   "en": "a wedding song",
-   "ny": "nyimbo ya ukwati",
-   "act": true
-  },
-  {
    "id": "culture-014",
    "en": "a call-and-response song",
-   "act": true
-  },
-  {
-   "id": "culture-015",
-   "en": "a church praise song",
-   "act": true
-  },
-  {
-   "id": "culture-016",
-   "en": "a serenade",
    "act": true
   },
   {
@@ -878,18 +1130,8 @@
    "act": true
   },
   {
-   "id": "culture-025",
-   "en": "a church choir procession",
-   "act": true
-  },
-  {
    "id": "culture-026",
    "en": "a naming ceremony",
-   "act": true
-  },
-  {
-   "id": "culture-027",
-   "en": "a village dance",
    "act": true
   },
   {
@@ -910,11 +1152,6 @@
    "act": true
   },
   {
-   "id": "culture-032",
-   "en": "harvesting maize together",
-   "act": true
-  },
-  {
    "id": "culture-033",
    "en": "a communal village clean-up",
    "act": true
@@ -925,15 +1162,75 @@
    "act": true
   },
   {
-   "id": "culture-035",
-   "en": "a market day",
-   "ny": "tsiku la msika",
-   "act": true
-  },
-  {
    "id": "culture-037",
    "en": "traditional basket weaving",
    "ny": "kuluka madengu",
+   "act": true
+  },
+  {
+   "id": "culture-038",
+   "en": "Ingoma dance",
+   "act": true
+  },
+  {
+   "id": "culture-039",
+   "en": "Tchopa dance",
+   "act": true
+  },
+  {
+   "id": "culture-040",
+   "en": "Beni dance",
+   "act": true
+  },
+  {
+   "id": "culture-041",
+   "en": "asking a riddle",
+   "ny": "kunena ndagi",
+   "act": true
+  },
+  {
+   "id": "culture-042",
+   "en": "carving wood",
+   "act": true
+  },
+  {
+   "id": "culture-043",
+   "en": "making a clay pot",
+   "ny": "kuumba mbiya",
+   "act": true
+  },
+  {
+   "id": "culture-044",
+   "en": "plaiting hair",
+   "ny": "kuluka tsitsi",
+   "act": true
+  },
+  {
+   "id": "culture-045",
+   "en": "carrying a baby on your back",
+   "ny": "kubereka mwana kumsana",
+   "act": true
+  },
+  {
+   "id": "culture-046",
+   "en": "throwing money at a wedding",
+   "ny": "perekani perekani",
+   "act": true
+  },
+  {
+   "id": "culture-047",
+   "en": "Independence Day celebrations",
+   "act": true
+  },
+  {
+   "id": "culture-048",
+   "en": "sharing food from one plate",
+   "act": true
+  },
+  {
+   "id": "culture-049",
+   "en": "eating with your hands",
+   "ny": "kudya ndi manja",
    "act": true
   }
  ],
@@ -1001,6 +1298,141 @@
   {
    "id": "famous-020",
    "en": "Onesimus",
+   "act": false
+  },
+  {
+   "id": "famous-021",
+   "en": "Tabitha Chawinga",
+   "note": "Footballer",
+   "act": false
+  },
+  {
+   "id": "famous-022",
+   "en": "Temwa Chawinga",
+   "note": "Footballer",
+   "act": false
+  },
+  {
+   "id": "famous-023",
+   "en": "Mwai Kumwenda",
+   "note": "Netball player",
+   "act": false
+  },
+  {
+   "id": "famous-024",
+   "en": "Gabadinho Mhango",
+   "note": "Footballer",
+   "act": false
+  },
+  {
+   "id": "famous-025",
+   "en": "Kinnah Phiri",
+   "note": "Footballer and coach",
+   "act": false
+  },
+  {
+   "id": "famous-026",
+   "en": "Skeffa Chimoto",
+   "act": false
+  },
+  {
+   "id": "famous-027",
+   "en": "Black Missionaries",
+   "act": false
+  },
+  {
+   "id": "famous-028",
+   "en": "Evison Matafale",
+   "act": false
+  },
+  {
+   "id": "famous-029",
+   "en": "Anthony Makondetsa",
+   "act": false
+  },
+  {
+   "id": "famous-030",
+   "en": "Sally Nyundo",
+   "act": false
+  },
+  {
+   "id": "famous-031",
+   "en": "Faith Mussa",
+   "act": false
+  },
+  {
+   "id": "famous-032",
+   "en": "Lulu",
+   "act": false
+  },
+  {
+   "id": "famous-033",
+   "en": "Piksy",
+   "act": false
+  },
+  {
+   "id": "famous-034",
+   "en": "Maskal",
+   "act": false
+  },
+  {
+   "id": "famous-035",
+   "en": "Gwamba",
+   "act": false
+  },
+  {
+   "id": "famous-036",
+   "en": "Sonye",
+   "act": false
+  },
+  {
+   "id": "famous-037",
+   "en": "Lawi",
+   "act": false
+  },
+  {
+   "id": "famous-038",
+   "en": "Peter Mawanga",
+   "act": false
+  },
+  {
+   "id": "famous-039",
+   "en": "Ethel Kamwendo",
+   "act": false
+  },
+  {
+   "id": "famous-040",
+   "en": "Allan Namoko",
+   "note": "Banjo musician",
+   "act": false
+  },
+  {
+   "id": "famous-041",
+   "en": "Esau Mwamwaya",
+   "note": "Singer with The Very Best",
+   "act": false
+  },
+  {
+   "id": "famous-042",
+   "en": "Malawi Mouse Boys",
+   "act": false
+  },
+  {
+   "id": "famous-043",
+   "en": "Jack Mapanje",
+   "note": "Poet",
+   "act": false
+  },
+  {
+   "id": "famous-044",
+   "en": "Legson Kayira",
+   "note": "Writer",
+   "act": false
+  },
+  {
+   "id": "famous-045",
+   "en": "Theresa Kachindamoto",
+   "note": "Chief known for ending child marriages",
    "act": false
   }
  ],
@@ -1144,11 +1576,6 @@
    "act": true
   },
   {
-   "id": "jobs-025",
-   "en": "athletics",
-   "act": true
-  },
-  {
    "id": "jobs-026",
    "en": "boxing",
    "ny": "nkhonya",
@@ -1211,8 +1638,60 @@
    "act": true
   },
   {
-   "id": "jobs-038",
-   "en": "long jump",
+   "id": "jobs-039",
+   "en": "pastor",
+   "ny": "m'busa",
+   "act": true
+  },
+  {
+   "id": "jobs-040",
+   "en": "security guard",
+   "ny": "mlonda",
+   "act": true
+  },
+  {
+   "id": "jobs-041",
+   "en": "pilot",
+   "ny": "woyendetsa ndege",
+   "act": true
+  },
+  {
+   "id": "jobs-042",
+   "en": "photographer",
+   "ny": "wojambula zithunzi",
+   "act": true
+  },
+  {
+   "id": "jobs-043",
+   "en": "judge",
+   "ny": "woweruza",
+   "act": true
+  },
+  {
+   "id": "jobs-044",
+   "en": "shoe repairer",
+   "act": true
+  },
+  {
+   "id": "jobs-045",
+   "en": "DJ",
+   "act": true
+  },
+  {
+   "id": "jobs-046",
+   "en": "hopscotch",
+   "ny": "phada",
+   "act": true
+  },
+  {
+   "id": "jobs-047",
+   "en": "hide and seek",
+   "ny": "kubisalirana",
+   "act": true
+  },
+  {
+   "id": "jobs-048",
+   "en": "tug of war",
    "act": true
   }
  ],
@@ -1335,16 +1814,6 @@
    "act": true
   },
   {
-   "id": "things-022",
-   "en": "desktop computer",
-   "act": true
-  },
-  {
-   "id": "things-023",
-   "en": "tablet",
-   "act": true
-  },
-  {
    "id": "things-024",
    "en": "television remote",
    "act": true
@@ -1385,16 +1854,6 @@
    "act": true
   },
   {
-   "id": "things-032",
-   "en": "smartwatch",
-   "act": true
-  },
-  {
-   "id": "things-033",
-   "en": "computer mouse",
-   "act": true
-  },
-  {
    "id": "things-034",
    "en": "keyboard",
    "act": true
@@ -1405,24 +1864,9 @@
    "act": true
   },
   {
-   "id": "things-036",
-   "en": "radio antenna",
-   "act": true
-  },
-  {
    "id": "things-037",
    "en": "SIM card",
    "ny": "simukadi",
-   "act": true
-  },
-  {
-   "id": "things-038",
-   "en": "mobile money phone",
-   "act": true
-  },
-  {
-   "id": "things-039",
-   "en": "charging cable",
    "act": true
   },
   {
@@ -1508,11 +1952,6 @@
    "act": true
   },
   {
-   "id": "things-054",
-   "en": "travel bag",
-   "act": true
-  },
-  {
    "id": "things-055",
    "en": "school ruler",
    "act": true
@@ -1544,19 +1983,9 @@
    "act": true
   },
   {
-   "id": "funny-002",
-   "en": "feeling embarrassed",
-   "act": true
-  },
-  {
    "id": "funny-003",
    "en": "being jealous",
    "ny": "kuchita nsanje",
-   "act": true
-  },
-  {
-   "id": "funny-004",
-   "en": "getting a surprise",
    "act": true
   },
   {
@@ -1599,11 +2028,6 @@
    "id": "funny-011",
    "en": "being disappointed",
    "ny": "kukhumudwa",
-   "act": true
-  },
-  {
-   "id": "funny-012",
-   "en": "being excited",
    "act": true
   },
   {
@@ -1671,11 +2095,6 @@
    "act": true
   },
   {
-   "id": "funny-025",
-   "en": "a wedding dance",
-   "act": true
-  },
-  {
    "id": "funny-026",
    "en": "a romantic phone call",
    "act": true
@@ -1683,16 +2102,6 @@
   {
    "id": "funny-027",
    "en": "being caught flirting",
-   "act": true
-  },
-  {
-   "id": "funny-028",
-   "en": "introducing your partner",
-   "act": true
-  },
-  {
-   "id": "funny-029",
-   "en": "sending a love message",
    "act": true
   },
   {
@@ -1704,11 +2113,6 @@
   {
    "id": "funny-031",
    "en": "a couple arguing",
-   "act": true
-  },
-  {
-   "id": "funny-032",
-   "en": "making up after an argument",
    "act": true
   },
   {
@@ -1730,11 +2134,6 @@
   {
    "id": "funny-036",
    "en": "a surprise gift",
-   "act": true
-  },
-  {
-   "id": "funny-037",
-   "en": "a long-distance video call",
    "act": true
   },
   {
@@ -1791,11 +2190,6 @@
    "act": true
   },
   {
-   "id": "funny-048",
-   "en": "someone bargaining for one tomato",
-   "act": true
-  },
-  {
    "id": "funny-049",
    "en": "rain starting after washing clothes",
    "act": true
@@ -1846,6 +2240,44 @@
   {
    "id": "funny-059",
    "en": "a visitor arriving when food is finished",
+   "act": true
+  },
+  {
+   "id": "funny-060",
+   "en": "being chased by a dog",
+   "ny": "kuthamangitsidwa ndi galu",
+   "act": true
+  },
+  {
+   "id": "funny-061",
+   "en": "stepping on a thorn",
+   "ny": "kuponda minga",
+   "act": true
+  },
+  {
+   "id": "funny-062",
+   "en": "eating food that is too hot",
+   "act": true
+  },
+  {
+   "id": "funny-063",
+   "en": "a lizard falling on you",
+   "act": true
+  },
+  {
+   "id": "funny-064",
+   "en": "laughing at the wrong time",
+   "act": true
+  },
+  {
+   "id": "funny-065",
+   "en": "falling off a bicycle",
+   "ny": "kugwa panjinga",
+   "act": true
+  },
+  {
+   "id": "funny-066",
+   "en": "pretending you have no change",
    "act": true
   }
  ]

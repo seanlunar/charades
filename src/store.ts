@@ -11,13 +11,14 @@ export type Setup = { mode: Mode; seconds: number; rounds: number; teamCount: nu
 type State = {
   settings: Settings;
   setup: Setup;
+  /** Ids of words already shown, oldest first. */
   seen: string[];
   match: Match | null;
   answers: Answer[];
   set: (change: Partial<Settings>) => void;
   changeSetup: (change: Partial<Setup>) => void;
   startMatch: (match: Omit<Match, 'turn'>) => void;
-  markSeen: (id: string, forget: string[]) => void;
+  markSeen: (id: string) => void;
   endRound: (answers: Answer[]) => void;
   toggleAnswer: (index: number) => void;
   commitTurn: () => void;
@@ -34,11 +35,7 @@ export const useStore = create<State>()(
       set: (change) => set((s) => ({ settings: { ...s.settings, ...change } })),
       changeSetup: (change) => set((s) => ({ setup: { ...s.setup, ...change } })),
       startMatch: (match) => set({ match: { ...match, turn: 0 }, answers: [] }),
-      markSeen: (id, forget) =>
-        set((s) => {
-          const drop = new Set(forget);
-          return { seen: [...s.seen.filter((x) => x !== id && !drop.has(x)), id] };
-        }),
+      markSeen: (id) => set((s) => ({ seen: [...s.seen.filter((x) => x !== id), id] })),
       endRound: (answers) => set({ answers }),
       toggleAnswer: (index) => set((s) => ({ answers: s.answers.map((a, i) => (i === index ? { ...a, correct: !a.correct } : a)) })),
       commitTurn: () => set((s) => ({ match: s.match && finishTurn(s.match, s.answers), answers: [] })),

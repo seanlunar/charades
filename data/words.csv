@@ -18,6 +18,29 @@ food-016,food,cassava,chinangwa,draft,,no,use
 food-017,food,sweet potato leaves,kholowa,draft,,no,use
 food-018,food,groundnuts,mtedza,draft,,no,use
 food-019,food,tomato relish,,,,no,use
+food-020,food,usipa,usipa,draft,"Small lake fish, often dried",no,use
+food-021,food,okra,therere,draft,,no,use
+food-022,food,porridge,phala,draft,,no,use
+food-023,food,eggs,mazira,draft,,no,use
+food-024,food,mango,mango,draft,,no,use
+food-025,food,bananas,nthochi,draft,,no,use
+food-026,food,sugar cane,nzimbe,draft,,no,use
+food-027,food,avocado,peyala,draft,,no,use
+food-028,food,pumpkin,dzungu,draft,,no,use
+food-029,food,baobab fruit,malambe,draft,,no,use
+food-030,food,bread,buledi,draft,,no,use
+food-031,food,chips,tchipisi,draft,,no,use
+food-032,food,pigeon peas,nandolo,draft,,no,use
+food-033,food,cowpeas,khobwe,draft,,no,use
+food-034,food,mbalagha,mbalagha,draft,Banana dish from Karonga,no,use
+food-035,food,futali,futali,draft,Cassava or sweet potato cooked with groundnut flour,no,use
+food-036,food,flying termites,ngumbi,draft,,no,use
+food-037,food,roasted mice,mbewa,draft,,no,use
+food-038,food,honey,uchi,draft,,no,use
+food-039,food,guava,gwafa,draft,,no,use
+food-040,food,samosa,samusa,draft,,no,use
+food-041,food,popcorn,,,,no,use
+food-042,food,pawpaw,papaya,draft,,no,use
 animals-001,animals,chicken,nkhuku,draft,,yes,use
 animals-002,animals,goat,mbuzi,draft,,yes,use
 animals-003,animals,cow,ng'ombe,draft,,yes,use
@@ -38,6 +61,30 @@ animals-017,animals,hippopotamus,mvuu,draft,,yes,use
 animals-018,animals,crocodile,ng'ona,draft,,yes,use
 animals-019,animals,fish,nsomba,draft,,yes,use
 animals-020,animals,mosquito,udzudzu,draft,,yes,use
+animals-021,animals,sheep,nkhosa,draft,,yes,use
+animals-022,animals,horse,kavalo,draft,,yes,use
+animals-023,animals,zebra,mbidzi,draft,,yes,use
+animals-024,animals,buffalo,njati,draft,,yes,use
+animals-025,animals,leopard,nyalugwe,draft,,yes,use
+animals-026,animals,hyena,fisi,draft,,yes,use
+animals-027,animals,giraffe,kadyamsonga,draft,,yes,use
+animals-028,animals,rhinoceros,chipembere,draft,,yes,use
+animals-029,animals,warthog,njiri,draft,,yes,use
+animals-030,animals,tortoise,kamba,draft,,yes,use
+animals-031,animals,chameleon,nanzikambe,draft,,yes,use
+animals-032,animals,lizard,buluzi,draft,,yes,use
+animals-033,animals,rat,khoswe,draft,,yes,use
+animals-034,animals,bat,mleme,draft,,yes,use
+animals-035,animals,owl,kadzidzi,draft,,yes,use
+animals-036,animals,ostrich,nthiwatiwa,draft,,yes,use
+animals-037,animals,bee,njuchi,draft,,yes,use
+animals-038,animals,butterfly,gulugufe,draft,,yes,use
+animals-039,animals,spider,kangaude,draft,,yes,use
+animals-040,animals,snail,nkhono,draft,,yes,use
+animals-041,animals,crab,nkhanu,draft,,yes,use
+animals-042,animals,grasshopper,chiwala,draft,,yes,use
+animals-043,animals,eagle,chiwombankhanga,draft,,yes,use
+animals-044,animals,ants,nyerere,draft,,yes,use
 places-001,places,Lake Malawi,Nyanja ya Malawi,draft,,no,use
 places-002,places,Mount Mulanje,Phiri la Mulanje,draft,,no,use
 places-003,places,Zomba Plateau,,,,no,use
@@ -67,16 +114,25 @@ places-026,places,fishing boat,boti la asodzi,draft,,yes,use
 places-027,places,canoe,bwato,draft,,yes,use
 places-028,places,ambulance,ambulansi,draft,,yes,use
 places-029,places,fire engine,,,,yes,use
-places-030,places,police vehicle,,,,yes,use
-places-031,places,pickup truck,,,,yes,use
+places-030,places,police vehicle,,,,yes,cut
+places-031,places,pickup truck,,,,yes,cut
 places-032,places,lorry,lole,draft,,yes,use
 places-033,places,bus,basi,draft,,yes,use
 places-034,places,train,sitima,draft,,yes,use
 places-035,places,airplane,ndege,draft,,yes,use
-places-036,places,sailboat,,,,yes,use
+places-036,places,sailboat,,,,yes,cut
 places-037,places,wheelbarrow,wilibala,draft,,yes,use
-places-038,places,hand-pulled cart,,,,yes,use
+places-038,places,hand-pulled cart,,,,yes,cut
 places-039,places,fuel tanker,,,,yes,use
+places-040,places,Karonga,,,,no,use
+places-041,places,Likoma Island,,,,no,use
+places-042,places,Majete Wildlife Reserve,,,,no,use
+places-043,places,Shire River,,,,no,use
+places-044,places,Livingstonia,,,,no,use
+places-045,places,Kasungu,,,,no,use
+places-046,places,Nkhoma,,,,no,use
+places-047,places,Lake Chilwa,,,,no,use
+places-048,places,Mua Mission,,,,no,use
 daily-001,daily,fetching water,kutunga madzi,supplied,,yes,use
 daily-002,daily,sweeping the yard,kusesa pabwalo,supplied,,yes,use
 daily-003,daily,pounding maize,kuponda chimanga,supplied,,yes,use
@@ -86,14 +142,14 @@ daily-006,daily,cooking nsima,kuphika nsima,draft,,yes,use
 daily-007,daily,making tea,kuphika tiyi,draft,,yes,use
 daily-008,daily,going to the market,kupita ku msika,supplied,,yes,use
 daily-009,daily,riding a bicycle,kukwera njinga,draft,,yes,use
-daily-010,daily,boarding a minibus,kukwera minibasi,draft,,yes,use
+daily-010,daily,boarding a minibus,kukwera minibasi,draft,,yes,cut
 daily-011,daily,bargaining over tomatoes,kunenerera tomato,draft,,yes,use
 daily-012,daily,charging a phone,kutchaja foni,draft,,yes,use
 daily-013,daily,looking for network signal,kufunafuna netiweki,draft,,yes,use
 daily-014,daily,feeding chickens,kudyetsa nkhuku,draft,,yes,use
 daily-015,daily,washing a car,kutsuka galimoto,draft,,yes,use
-daily-016,daily,carrying a bucket on your head,kusenza chidebe pamutu,draft,,yes,use
-daily-017,daily,greeting neighbours,kupereka moni kwa oyandikana nawo,supplied,,yes,use
+daily-016,daily,carrying a bucket on your head,kusenza chidebe pamutu,draft,,yes,cut
+daily-017,daily,greeting neighbours,kupereka moni kwa oyandikana nawo,supplied,,yes,cut
 daily-018,daily,locking the gate,kukhoma geti,draft,,yes,use
 daily-019,daily,writing on a chalkboard,kulemba pabolodi,draft,,yes,use
 daily-020,daily,raising your hand in class,kukweza dzanja m'kalasi,draft,,yes,use
@@ -104,10 +160,10 @@ daily-024,daily,ringing the school bell,kuliza belu la sukulu,draft,,yes,use
 daily-025,daily,playing during break time,,,,yes,use
 daily-026,daily,reading in the library,kuwerenga mulaibulale,draft,,yes,use
 daily-027,daily,carrying a school bag,kunyamula chikwama cha kusukulu,draft,,yes,use
-daily-028,daily,school assembly,,,,yes,use
+daily-028,daily,school assembly,,,,yes,cut
 daily-029,daily,head teacher giving a speech,,,,yes,use
 daily-030,daily,borrowing a pen,kubwereka cholembera,draft,,yes,use
-daily-031,daily,copying notes,,,,yes,use
+daily-031,daily,copying notes,,,,yes,cut
 daily-032,daily,solving a maths problem,kuchita masamu,draft,,yes,use
 daily-033,daily,doing homework,,,,yes,use
 daily-034,daily,school sports day,,,,yes,use
@@ -119,37 +175,43 @@ daily-039,daily,weeding a garden,,,,yes,use
 daily-040,daily,watering crops,kuthirira mbewu,draft,,yes,use
 daily-041,daily,harvesting maize,kukolola chimanga,supplied,,yes,use
 daily-042,daily,shelling maize,kutonola chimanga,draft,,yes,use
-daily-043,daily,drying maize,kuyanika chimanga,draft,,yes,use
+daily-043,daily,drying maize,kuyanika chimanga,draft,,yes,cut
 daily-044,daily,sorting beans,kusankha nyemba,draft,,yes,use
 daily-045,daily,milking a cow,kukama ng'ombe,draft,,yes,use
-daily-046,daily,feeding goats,kudyetsa mbuzi,draft,,yes,use
+daily-046,daily,feeding goats,kudyetsa mbuzi,draft,,yes,cut
 daily-047,daily,herding cattle,kuweta ng'ombe,draft,,yes,use
 daily-048,daily,spraying crops,,,,yes,use
 daily-049,daily,digging ridges,,,,yes,use
-daily-050,daily,planting groundnuts,kubzala mtedza,draft,,yes,use
-daily-051,daily,harvesting cassava,,,,yes,use
+daily-050,daily,planting groundnuts,kubzala mtedza,draft,,yes,cut
+daily-051,daily,harvesting cassava,,,,yes,cut
 daily-052,daily,selling tomatoes,kugulitsa tomato,draft,,yes,use
 daily-053,daily,carrying fertiliser,kunyamula feteleza,draft,,yes,use
 daily-054,daily,threshing rice,,,,yes,use
-daily-055,daily,fishing in a lake,kusodza nsomba m'nyanja,draft,,yes,use
+daily-055,daily,fishing in a lake,kusodza nsomba m'nyanja,draft,,yes,cut
 daily-056,daily,building a chicken coop,kumanga khola la nkhuku,draft,,yes,use
 daily-057,daily,chasing birds from a field,kuthamangitsa mbalame m'munda,draft,,yes,use
+daily-058,daily,brushing your teeth,kutsuka mano,draft,,yes,use
+daily-059,daily,bathing a baby,kusambitsa mwana,draft,,yes,use
+daily-060,daily,ironing clothes,kusita zovala,draft,,yes,use
+daily-061,daily,lighting a fire,kuyatsa moto,draft,,yes,use
+daily-062,daily,washing dishes,kutsuka mbale,draft,,yes,use
+daily-063,daily,buying airtime,kugula mayunitsi,draft,,yes,use
 culture-001,culture,kwasa kwasa dancing,,,,yes,use
 culture-002,culture,Malipenga dance,,,,yes,use
 culture-003,culture,a gospel choir,,,,yes,use
-culture-004,culture,a wedding band,,,,yes,use
-culture-005,culture,a village choir,,,,yes,use
+culture-004,culture,a wedding band,,,,yes,cut
+culture-005,culture,a village choir,,,,yes,cut
 culture-006,culture,playing the bangwe,,,,yes,use
-culture-007,culture,playing the ngoma,,,,yes,use
+culture-007,culture,playing the ngoma,,,,yes,cut
 culture-008,culture,singing a nursery rhyme,,,,yes,use
 culture-009,culture,singing a national song,,,,yes,use
 culture-010,culture,a reggae performance,,,,yes,use
 culture-011,culture,a hip-hop performance,,,,yes,use
-culture-012,culture,a live gospel concert,,,,yes,use
-culture-013,culture,a wedding song,nyimbo ya ukwati,draft,,yes,use
+culture-012,culture,a live gospel concert,,,,yes,cut
+culture-013,culture,a wedding song,nyimbo ya ukwati,draft,,yes,cut
 culture-014,culture,a call-and-response song,,,,yes,use
-culture-015,culture,a church praise song,,,,yes,use
-culture-016,culture,a serenade,,,,yes,use
+culture-015,culture,a church praise song,,,,yes,cut
+culture-016,culture,a serenade,,,,yes,cut
 culture-017,culture,a music video shoot,,,,yes,use
 culture-018,culture,a karaoke performance,,,,yes,use
 culture-019,culture,wearing a chitenje,kuvala chitenje,draft,,yes,use
@@ -158,19 +220,31 @@ culture-021,culture,traditional wedding negotiations,,,,yes,use
 culture-022,culture,a village chief's meeting,msonkhano wa mfumu,draft,,yes,use
 culture-023,culture,traditional drumming,kuimba ng'oma,draft,,yes,use
 culture-024,culture,a wedding procession,,,,yes,use
-culture-025,culture,a church choir procession,,,,yes,use
+culture-025,culture,a church choir procession,,,,yes,cut
 culture-026,culture,a naming ceremony,,,,yes,use
-culture-027,culture,a village dance,,,,yes,use
+culture-027,culture,a village dance,,,,yes,cut
 culture-028,culture,storytelling around a fire,kunena nthano pamoto,draft,,yes,use
 culture-029,culture,welcoming visitors,kulandira alendo,draft,,yes,use
 culture-030,culture,respectful greeting of elders,,,,yes,use
 culture-031,culture,a traditional initiation dance,,,,yes,hold
-culture-032,culture,harvesting maize together,,,,yes,use
+culture-032,culture,harvesting maize together,,,,yes,cut
 culture-033,culture,a communal village clean-up,,,,yes,use
 culture-034,culture,a family reunion,,,,yes,use
-culture-035,culture,a market day,tsiku la msika,draft,,yes,use
+culture-035,culture,a market day,tsiku la msika,draft,,yes,cut
 culture-036,culture,a funeral procession,,,,yes,hold
 culture-037,culture,traditional basket weaving,kuluka madengu,draft,,yes,use
+culture-038,culture,Ingoma dance,,,,yes,use
+culture-039,culture,Tchopa dance,,,,yes,use
+culture-040,culture,Beni dance,,,,yes,use
+culture-041,culture,asking a riddle,kunena ndagi,draft,,yes,use
+culture-042,culture,carving wood,,,,yes,use
+culture-043,culture,making a clay pot,kuumba mbiya,draft,,yes,use
+culture-044,culture,plaiting hair,kuluka tsitsi,draft,,yes,use
+culture-045,culture,carrying a baby on your back,kubereka mwana kumsana,draft,,yes,use
+culture-046,culture,throwing money at a wedding,perekani perekani,draft,,yes,use
+culture-047,culture,Independence Day celebrations,,,,yes,use
+culture-048,culture,sharing food from one plate,,,,yes,use
+culture-049,culture,eating with your hands,kudya ndi manja,draft,,yes,use
 famous-001,famous,Dr. Hastings Kamuzu Banda,,,,no,hold
 famous-002,famous,Joyce Banda,,,,no,hold
 famous-003,famous,Lazarus Chakwera,,,,no,hold
@@ -191,6 +265,31 @@ famous-017,famous,Phyzix,,,,no,use
 famous-018,famous,Driemo,,,,no,use
 famous-019,famous,Zani Challe,,,,no,use
 famous-020,famous,Onesimus,,,,no,use
+famous-021,famous,Tabitha Chawinga,,,Footballer,no,use
+famous-022,famous,Temwa Chawinga,,,Footballer,no,use
+famous-023,famous,Mwai Kumwenda,,,Netball player,no,use
+famous-024,famous,Gabadinho Mhango,,,Footballer,no,use
+famous-025,famous,Kinnah Phiri,,,Footballer and coach,no,use
+famous-026,famous,Skeffa Chimoto,,,,no,use
+famous-027,famous,Black Missionaries,,,,no,use
+famous-028,famous,Evison Matafale,,,,no,use
+famous-029,famous,Anthony Makondetsa,,,,no,use
+famous-030,famous,Sally Nyundo,,,,no,use
+famous-031,famous,Faith Mussa,,,,no,use
+famous-032,famous,Lulu,,,,no,use
+famous-033,famous,Piksy,,,,no,use
+famous-034,famous,Maskal,,,,no,use
+famous-035,famous,Gwamba,,,,no,use
+famous-036,famous,Sonye,,,,no,use
+famous-037,famous,Lawi,,,,no,use
+famous-038,famous,Peter Mawanga,,,,no,use
+famous-039,famous,Ethel Kamwendo,,,,no,use
+famous-040,famous,Allan Namoko,,,Banjo musician,no,use
+famous-041,famous,Esau Mwamwaya,,,Singer with The Very Best,no,use
+famous-042,famous,Malawi Mouse Boys,,,,no,use
+famous-043,famous,Jack Mapanje,,,Poet,no,use
+famous-044,famous,Legson Kayira,,,Writer,no,use
+famous-045,famous,Theresa Kachindamoto,,,Chief known for ending child marriages,no,use
 jobs-001,jobs,teacher,mphunzitsi,supplied,,yes,use
 jobs-002,jobs,nurse,namwino,draft,,yes,use
 jobs-003,jobs,doctor,dokotala,draft,,yes,use
@@ -215,7 +314,7 @@ jobs-021,jobs,football,mpira wamiyendo,draft,,yes,use
 jobs-022,jobs,netball,mpira wamanja,draft,,yes,use
 jobs-023,jobs,basketball,,,,yes,use
 jobs-024,jobs,volleyball,,,,yes,use
-jobs-025,jobs,athletics,,,,yes,use
+jobs-025,jobs,athletics,,,,yes,cut
 jobs-026,jobs,boxing,nkhonya,draft,,yes,use
 jobs-027,jobs,wrestling,,,,yes,use
 jobs-028,jobs,swimming,kusambira,draft,,yes,use
@@ -228,7 +327,17 @@ jobs-034,jobs,playing pool,,,,yes,use
 jobs-035,jobs,playing darts,,,,yes,use
 jobs-036,jobs,running a relay,,,,yes,use
 jobs-037,jobs,high jump,,,,yes,use
-jobs-038,jobs,long jump,,,,yes,use
+jobs-038,jobs,long jump,,,,yes,cut
+jobs-039,jobs,pastor,m'busa,draft,,yes,use
+jobs-040,jobs,security guard,mlonda,draft,,yes,use
+jobs-041,jobs,pilot,woyendetsa ndege,draft,,yes,use
+jobs-042,jobs,photographer,wojambula zithunzi,draft,,yes,use
+jobs-043,jobs,judge,woweruza,draft,,yes,use
+jobs-044,jobs,shoe repairer,,,,yes,use
+jobs-045,jobs,DJ,,,,yes,use
+jobs-046,jobs,hopscotch,phada,draft,,yes,use
+jobs-047,jobs,hide and seek,kubisalirana,draft,,yes,use
+jobs-048,jobs,tug of war,,,,yes,use
 things-001,things,mortar and pestle,mtondo ndi musi,draft,,yes,use
 things-002,things,charcoal iron,,,,yes,use
 things-003,things,broom,tsache,draft,,yes,use
@@ -250,8 +359,8 @@ things-018,things,hoe,khasu,draft,,yes,use
 things-019,things,wooden spoon,mthiko,draft,,yes,use
 things-020,things,smartphone,foni,draft,,yes,use
 things-021,things,laptop,laputopu,draft,,yes,use
-things-022,things,desktop computer,,,,yes,use
-things-023,things,tablet,,,,yes,use
+things-022,things,desktop computer,,,,yes,cut
+things-023,things,tablet,,,,yes,cut
 things-024,things,television remote,,,,yes,use
 things-025,things,solar panel,,,,yes,use
 things-026,things,power bank,,,,yes,use
@@ -260,14 +369,14 @@ things-028,things,printer,,,,yes,use
 things-029,things,Wi-Fi router,,,,yes,use
 things-030,things,drone,,,,yes,use
 things-031,things,digital camera,,,,yes,use
-things-032,things,smartwatch,,,,yes,use
-things-033,things,computer mouse,,,,yes,use
+things-032,things,smartwatch,,,,yes,cut
+things-033,things,computer mouse,,,,yes,cut
 things-034,things,keyboard,,,,yes,use
 things-035,things,projector,,,,yes,use
-things-036,things,radio antenna,,,,yes,use
+things-036,things,radio antenna,,,,yes,cut
 things-037,things,SIM card,simukadi,draft,,yes,use
-things-038,things,mobile money phone,,,,yes,use
-things-039,things,charging cable,,,,yes,use
+things-038,things,mobile money phone,,,,yes,cut
+things-039,things,charging cable,,,,yes,cut
 things-040,things,umbrella,ambulera,draft,,yes,use
 things-041,things,suitcase,sutikesi,draft,,yes,use
 things-042,things,padlock,loko,draft,,yes,use
@@ -282,15 +391,15 @@ things-050,things,soap,sopo,draft,,yes,use
 things-051,things,candle,kandulo,draft,,yes,use
 things-052,things,matches,machesi,draft,,yes,use
 things-053,things,shopping basket,dengu,draft,,yes,use
-things-054,things,travel bag,,,,yes,use
+things-054,things,travel bag,,,,yes,cut
 things-055,things,school ruler,,,,yes,use
 things-056,things,newspaper,nyuzipepala,draft,,yes,use
 things-057,things,wristwatch,wotchi ya pamkono,draft,,yes,use
 things-058,things,pair of slippers,masilipasi,draft,,yes,use
 funny-001,funny,being very happy,kusangalala kwambiri,supplied,,yes,use
-funny-002,funny,feeling embarrassed,,,,yes,use
+funny-002,funny,feeling embarrassed,,,,yes,cut
 funny-003,funny,being jealous,kuchita nsanje,draft,,yes,use
-funny-004,funny,getting a surprise,,,,yes,use
+funny-004,funny,getting a surprise,,,,yes,cut
 funny-005,funny,feeling sleepy,kumva tulo,draft,,yes,use
 funny-006,funny,being confused,kusokonezeka,draft,,yes,use
 funny-007,funny,being angry,kukwiya,supplied,,yes,use
@@ -298,7 +407,7 @@ funny-008,funny,feeling shy,kuchita manyazi,draft,,yes,use
 funny-009,funny,being proud,kunyada,draft,,yes,use
 funny-010,funny,being worried,kudandaula,draft,,yes,use
 funny-011,funny,being disappointed,kukhumudwa,draft,,yes,use
-funny-012,funny,being excited,,,,yes,use
+funny-012,funny,being excited,,,,yes,cut
 funny-013,funny,being bored,,,,yes,use
 funny-014,funny,being frightened,kuchita mantha,draft,,yes,use
 funny-015,funny,being suspicious,,,,yes,use
@@ -311,19 +420,19 @@ funny-021,funny,asking someone out,kupempha munthu kuti mukhale pachibwenzi,supp
 funny-022,funny,proposing marriage,kufunsira mbeta,draft,,yes,use
 funny-023,funny,meeting the in-laws,,,,yes,use
 funny-024,funny,a first date,,,,yes,use
-funny-025,funny,a wedding dance,,,,yes,use
+funny-025,funny,a wedding dance,,,,yes,cut
 funny-026,funny,a romantic phone call,,,,yes,use
 funny-027,funny,being caught flirting,,,,yes,use
-funny-028,funny,introducing your partner,,,,yes,use
-funny-029,funny,sending a love message,,,,yes,use
+funny-028,funny,introducing your partner,,,,yes,cut
+funny-029,funny,sending a love message,,,,yes,cut
 funny-030,funny,waiting for a reply,kudikira yankho,draft,,yes,use
 funny-031,funny,a couple arguing,,,,yes,use
-funny-032,funny,making up after an argument,,,,yes,use
+funny-032,funny,making up after an argument,,,,yes,cut
 funny-033,funny,sharing an umbrella,,,,yes,use
 funny-034,funny,holding hands,kugwirana manja,draft,,yes,use
 funny-035,funny,getting relationship advice,,,,yes,use
 funny-036,funny,a surprise gift,,,,yes,use
-funny-037,funny,a long-distance video call,,,,yes,use
+funny-037,funny,a long-distance video call,,,,yes,cut
 funny-038,funny,forgetting an anniversary,,,,yes,use
 funny-039,funny,singing to your sweetheart,,,,yes,use
 funny-040,funny,power going off during a movie,magetsi azima pa nthawi ya kanema,supplied,,yes,use
@@ -334,7 +443,7 @@ funny-044,funny,a chicken stealing food,nkhuku ikuba chakudya,draft,,yes,use
 funny-045,funny,a goat eating washing,mbuzi ikudya zovala,draft,,yes,use
 funny-046,funny,a phone battery dying during a call,,,,yes,use
 funny-047,funny,pretending to understand English,,,,yes,use
-funny-048,funny,someone bargaining for one tomato,,,,yes,use
+funny-048,funny,someone bargaining for one tomato,,,,yes,cut
 funny-049,funny,rain starting after washing clothes,,,,yes,use
 funny-050,funny,getting stuck in a long bank queue,,,,yes,use
 funny-051,funny,a neighbour borrowing salt,woyandikana naye akubwereka mchere,draft,,yes,use
@@ -346,6 +455,13 @@ funny-056,funny,a child hiding report cards,,,,yes,use
 funny-057,funny,a loudspeaker announcing a meeting,,,,yes,use
 funny-058,funny,someone dancing when their favourite song plays,,,,yes,use
 funny-059,funny,a visitor arriving when food is finished,,,,yes,use
+funny-060,funny,being chased by a dog,kuthamangitsidwa ndi galu,draft,,yes,use
+funny-061,funny,stepping on a thorn,kuponda minga,draft,,yes,use
+funny-062,funny,eating food that is too hot,,,,yes,use
+funny-063,funny,a lizard falling on you,,,,yes,use
+funny-064,funny,laughing at the wrong time,,,,yes,use
+funny-065,funny,falling off a bicycle,kugwa panjinga,draft,,yes,use
+funny-066,funny,pretending you have no change,,,,yes,use
 later-001,later,Spider-Man,,,,no,later
 later-002,later,Superman,,,,no,later
 later-003,later,Batman,,,,no,later

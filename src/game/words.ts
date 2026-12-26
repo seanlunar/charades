@@ -2,18 +2,21 @@ export type Word = { id: string; en: string; ny?: string; note?: string; act: bo
 export type Rng = () => number;
 export type WordLang = 'ny' | 'en';
 
-export type Draw = { word: Word; restarted: boolean };
-
 /**
- * Picks a word that has not been seen in earlier rounds. Once every word has been seen the deck
- * starts again, but a word never repeats within a round. Returns null when the round has used them all.
+ * Picks the next word so that repeats come as late as possible. Words nobody has seen come first.
+ * Once a deck has been played through, only the half that was shown longest ago can come up,
+ * so the window shrinks as the round uses words up.
+ * `seen` runs from the oldest to the latest word shown. Returns null when the round has used every word.
  */
-export function drawWord(words: Word[], seen: ReadonlySet<string>, usedThisRound: ReadonlySet<string>, rng: Rng = Math.random): Draw | null {
+export function drawWord(words: Word[], seen: readonly string[], usedThisRound: ReadonlySet<string>, rng: Rng = Math.random): Word | null {
+  const lastShown = new Map(seen.map((id, i) => [id, i]));
   const unused = words.filter((w) => !usedThisRound.has(w.id));
   if (unused.length === 0) return null;
-  const fresh = unused.filter((w) => !seen.has(w.id));
-  const pool = fresh.length > 0 ? fresh : unused;
-  return { word: pool[Math.floor(rng() * pool.length)], restarted: fresh.length === 0 };
+  let pool = unused.filter((w) => !lastShown.has(w.id));
+  if (pool.length === 0) {
+    pool = unused.sort((a, b) => lastShown.get(a.id)! - lastShown.get(b.id)!).slice(0, Math.max(1, Math.ceil(words.length / 2) - usedThisRound.size));
+  }
+  return pool[Math.floor(rng() * pool.length)];
 }
 
 /** The word to show large, and its other language when there is one worth showing. */

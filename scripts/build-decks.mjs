@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const DECKS = ['food', 'animals', 'places', 'daily', 'culture', 'famous', 'jobs', 'things', 'funny', 'later'];
-const STATUSES = ['use', 'hold', 'later'];
+const STATUSES = ['use', 'hold', 'later', 'cut'];
 
 function parseCsv(text) {
   const rows = [];
@@ -36,6 +36,7 @@ const root = new URL('../', import.meta.url);
 const [header, ...rows] = parseCsv(readFileSync(new URL('data/words.csv', root), 'utf8').replace(/^\uFEFF/, ''));
 const problems = [];
 const ids = new Set();
+const texts = new Map();
 const out = {};
 
 rows.forEach((cells, i) => {
@@ -47,6 +48,9 @@ rows.forEach((cells, i) => {
   if (!DECKS.includes(r.deck)) problems.push(`${where}: unknown deck "${r.deck}"`);
   if (!STATUSES.includes(r.status)) problems.push(`${where}: status must be one of ${STATUSES.join(', ')}`);
   if (r.status !== 'use') return;
+  const sameWord = texts.get(r.en.toLowerCase());
+  if (sameWord) problems.push(`${where}: "${r.en}" is already in the game as ${sameWord}`);
+  texts.set(r.en.toLowerCase(), r.id);
   (out[r.deck] ??= []).push({
     id: r.id,
     en: r.en,

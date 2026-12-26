@@ -65,12 +65,12 @@ function Round({ match }: { match: Match }) {
   );
 
   const nextWord = useCallback(() => {
-    const draw = drawWord(words, new Set(useStore.getState().seen), used.current);
+    const next = drawWord(words, useStore.getState().seen, used.current);
     setFlash(null);
-    setWord(draw?.word ?? null);
-    if (!draw) return finish(null);
-    used.current.add(draw.word.id);
-    markSeen(draw.word.id, draw.restarted ? words.map((w) => w.id) : []);
+    setWord(next);
+    if (!next) return finish(null);
+    used.current.add(next.id);
+    markSeen(next.id);
   }, [words, markSeen, finish]);
 
   const mark = (action: TiltAction) => {

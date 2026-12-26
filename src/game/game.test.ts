@@ -67,14 +67,28 @@ describe('tilt', () => {
 
 describe('words', () => {
   const words: Word[] = ['a', 'b', 'c'].map((id) => ({ id, en: id, act: true }));
-  it('prefers words not seen in earlier rounds', () => {
-    expect(drawWord(words, new Set(['a', 'c']), new Set())).toEqual({ word: words[1], restarted: false });
+  it('prefers words not seen in earlier rounds', () => expect(drawWord(words, ['a', 'c'], new Set())?.id).toBe('b'));
+  it('brings back the words shown longest ago first', () => {
+    for (const r of [0, 0.5, 0.99]) expect(drawWord(words, ['c', 'a', 'b'], new Set(), () => r)?.id).not.toBe('b');
   });
-  it('restarts a finished deck without repeating a word in the round', () => {
-    const d = drawWord(words, new Set(['a', 'b', 'c']), new Set(['a', 'b']));
-    expect(d).toEqual({ word: words[2], restarted: true });
+  it('never repeats a word from the last round, in any deck', () => {
+    for (const deck of DECKS) {
+      const all = deckWords(deck.id, 'describe');
+      let seen: string[] = [];
+      let last = new Set<string>();
+      for (let round = 0; round < 30; round++) {
+        const used = new Set<string>();
+        for (let i = 0; i < 12; i++) {
+          const word = drawWord(all, seen, used)!;
+          expect(last.has(word.id), `${deck.id}: ${word.en}`).toBe(false);
+          used.add(word.id);
+          seen = [...seen.filter((id) => id !== word.id), word.id];
+        }
+        last = used;
+      }
+    }
   });
-  it('ends when the round has used every word', () => expect(drawWord(words, new Set(), new Set(['a', 'b', 'c']))).toBeNull());
+  it('ends when the round has used every word', () => expect(drawWord(words, [], new Set(['a', 'b', 'c']))).toBeNull());
   it('shows one line when both languages match, and falls back to English', () => {
     expect(wordText({ id: 'x', en: 'Nsima', ny: 'nsima', act: false }, 'ny')).toEqual({ main: 'Nsima' });
     expect(wordText({ id: 'x', en: 'chess', act: true }, 'ny')).toEqual({ main: 'chess' });
