@@ -1,7 +1,18 @@
 {
   "cli": { "appVersionSource": "remote" },
   "build": {
-    "preview": { "distribution": "internal", "android": { "buildType": "apk" } },
+    "phones": {
+      "distribution": "internal",
+      "android": {
+        "gradleCommand": ":app:assembleRelease -PreactNativeArchitectures=arm64-v8a -Pexpo.useLegacyPackaging=true -Pexpo.gif.enabled=false -Pexpo.webp.enabled=false"
+      }
+    },
+    "older-phones": {
+      "distribution": "internal",
+      "android": {
+        "gradleCommand": ":app:assembleRelease -PreactNativeArchitectures=armeabi-v7a -Pexpo.useLegacyPackaging=true -Pexpo.gif.enabled=false -Pexpo.webp.enabled=false"
+      }
+    },
     "production": { "autoIncrement": true }
   },
   "submit": { "production": {} }

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import data from '../data/words.json';
 import { DECKS, MIX_ID, deckWords } from '../data/decks';
 import { fitText } from './fitText';
-import { currentRound, currentTeam, finishTurn, isLastTurn, ranking, type Match } from './match';
+import { clock, currentRound, currentTeam, finishTurn, isLastTurn, ranking, type Match } from './match';
 import { TiltDetector } from './tilt';
 import { drawWord, wordText, type Word } from './words';
 
@@ -34,7 +34,7 @@ describe('tilt', () => {
   it('needs the phone back upright before the next tilt', () => {
     const d = ready();
     hold(d, -80);
-    hold(d, -35);
+    hold(d, -45);
     expect(hold(d, -80)).toEqual([]);
     hold(d, 0);
     expect(hold(d, -80)).toEqual(['correct']);
@@ -48,9 +48,41 @@ describe('tilt', () => {
     }
     expect(n).toBe(20);
   });
-  it('ignores small movements around a leaning rest position', () => {
-    const d = ready(20);
-    expect([...hold(d, 45), ...hold(d, -5), ...hold(d, 20)]).toEqual([]);
+  it('counts the tilts a neck can manage, in both directions', () => {
+    for (const rest of [-15, 0, 15]) {
+      expect(hold(ready(rest), rest - 40)).toEqual(['correct']);
+      expect(hold(ready(rest), rest + 40)).toEqual(['pass']);
+    }
+  });
+  it('keeps counting when the phone does not come all the way back', () => {
+    for (const slump of [-27, 27]) {
+      const d = ready();
+      let n = 0;
+      for (let i = 0; i < 10; i++) {
+        n += hold(d, i % 2 ? 75 : -75).length;
+        hold(d, slump);
+      }
+      expect(n).toBe(10);
+    }
+  });
+  it('does not score when a slumped phone is straightened', () => {
+    for (const slump of [-31, 31]) {
+      const d = ready();
+      hold(d, slump, 40);
+      expect(hold(d, 0, 40)).toEqual([]);
+    }
+  });
+  it('catches a quick flick, on fast and slow sensors', () => {
+    for (const ms of [20, 50, 100, 200]) {
+      const d = ready();
+      const actions = [];
+      for (let t = 0; t < 300; t += ms) actions.push(d.feed(at(60), ms));
+      expect(actions.filter(Boolean)).toEqual(['pass']);
+    }
+  });
+  it('ignores laughing and nodding', () => {
+    const d = ready(10);
+    for (let i = 0; i < 30; i++) expect([...hold(d, 28, 4), ...hold(d, -8, 4)]).toEqual([]);
   });
   it('does not score a phone picked up from a table', () => {
     const d = new TiltDetector();
@@ -63,6 +95,10 @@ describe('tilt', () => {
     expect(d.feed(at(-80))).toBeNull();
     expect(hold(d, 0)).toEqual([]);
   });
+});
+
+describe('clock', () => {
+  it('shows minutes and seconds', () => expect([180, 65, 9, 0].map(clock)).toEqual(['3:00', '1:05', '0:09', '0:00']));
 });
 
 describe('words', () => {

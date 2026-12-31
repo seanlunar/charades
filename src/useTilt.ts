@@ -10,7 +10,7 @@ const SIGN = Platform.OS === 'ios' ? -1 : 1;
  * Reads the accelerometer, which nearly every phone has. DeviceMotion also needs a gyroscope,
  * and many cheap Android phones do not have one.
  */
-export function useTilt(enabled: boolean, onTilt: (action: TiltAction) => void, onSample: (upright: boolean) => void) {
+export function useTilt(enabled: boolean, onTilt: (action: TiltAction) => void, onSample: (upright: boolean, ms: number) => void) {
   const [available, setAvailable] = useState(false);
   const [detector] = useState(() => new TiltDetector());
   const handlers = useRef({ onTilt, onSample });
@@ -26,10 +26,13 @@ export function useTilt(enabled: boolean, onTilt: (action: TiltAction) => void, 
       .then((ok) => {
         if (stopped || !ok) return;
         setAvailable(true);
-        Accelerometer.setUpdateInterval(50);
-        subscription = Accelerometer.addListener(({ x, y, z }) => {
-          const action = detector.feed({ x, y, z: z * SIGN });
-          handlers.current.onSample(detector.upright);
+        Accelerometer.setUpdateInterval(40);
+        let last = 0;
+        subscription = Accelerometer.addListener(({ x, y, z, timestamp }) => {
+          const ms = last ? Math.min(500, Math.max(1, (timestamp - last) * 1000)) : 40;
+          last = timestamp;
+          const action = detector.feed({ x, y, z: z * SIGN }, ms);
+          handlers.current.onSample(detector.upright, ms);
           if (action) handlers.current.onTilt(action);
         });
       })

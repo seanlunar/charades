@@ -8,7 +8,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { deckWords, getDeck } from '../data/decks';
 import { loadSounds, signal } from '../feedback';
 import { fitText } from '../game/fitText';
-import { currentRound, currentTeam, type Answer, type Match } from '../game/match';
+import { clock, currentRound, currentTeam, type Answer, type Match } from '../game/match';
 import type { TiltAction } from '../game/tilt';
 import { drawWord, wordText, type Word } from '../game/words';
 import { useText } from '../i18n';
@@ -17,8 +17,8 @@ import { useTilt } from '../useTilt';
 import { Button } from '../ui/parts';
 import { color, font } from '../ui/theme';
 
-const FLASH_MS = 600;
-const STILL_SAMPLES = 14; // about 0.7 seconds of holding still
+const FLASH_MS = 500;
+const STILL_MS = 700; // how long to hold the phone up before the countdown starts
 
 type Phase = 'wait' | 'count' | 'live' | 'paused';
 
@@ -65,7 +65,13 @@ function Round({ match }: { match: Match }) {
   );
 
   const nextWord = useCallback(() => {
-    const next = drawWord(words, useStore.getState().seen, used.current);
+    const draw = () => drawWord(words, useStore.getState().seen, used.current);
+    let next = draw();
+    if (!next) {
+      // A long round can go through a whole deck: carry on with the words shown longest ago.
+      used.current.clear();
+      next = draw();
+    }
     setFlash(null);
     setWord(next);
     if (!next) return finish(null);
@@ -88,9 +94,9 @@ function Round({ match }: { match: Match }) {
     signal('tick');
   };
 
-  const sensor = useTilt(tilt, mark, (upright) => {
-    still.current = phase === 'wait' && upright ? still.current + 1 : 0;
-    if (still.current >= STILL_SAMPLES) beginCount();
+  const sensor = useTilt(tilt, mark, (upright, ms) => {
+    still.current = phase === 'wait' && upright ? still.current + ms : 0;
+    if (still.current >= STILL_MS) beginCount();
   });
 
   const pause = useCallback(() => setPhase((p) => (p === 'paused' ? p : 'paused')), []);
@@ -231,7 +237,7 @@ function Round({ match }: { match: Match }) {
       <StatusBar hidden />
       <View style={styles.top}>
         <Text accessibilityLabel={`${left} ${t('seconds')}`} style={[styles.timer, { color: fg }]}>
-          {left}
+          {clock(left)}
         </Text>
         <Pressable accessibilityRole="button" onPress={pause} style={styles.pause}>
           <Text style={[styles.meta, { color: fg, textDecorationLine: 'underline' }]}>{t('pause')}</Text>

@@ -1,7 +1,7 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 import { deckWords, getDeck } from '../data/decks';
-import type { Mode } from '../game/match';
+import { ROUND_SECONDS, type Mode } from '../game/match';
 import { useText } from '../i18n';
 import { useStore } from '../store';
 import { Button, Choice, Header, Screen, styles as shared } from '../ui/parts';
@@ -47,7 +47,7 @@ export default function Setup() {
         ) : null}
         <Text style={shared.body}>{canAct ? t(mode === 'act' ? 'actHint' : 'describeHint') : t('noAct')}</Text>
       </View>
-      <Choice label={`${t('roundLength')} (${t('seconds')})`} value={setup.seconds} onChange={(seconds) => changeSetup({ seconds })} options={numbers(30, 60, 90)} />
+      <Choice label={`${t('roundLength')} (${t('minutes')})`} value={setup.seconds} onChange={(seconds) => changeSetup({ seconds })} options={ROUND_SECONDS.map((value) => ({ value, label: String(value / 60) }))} />
       <Choice label={t('teams')} value={setup.teamCount} onChange={(teamCount) => changeSetup({ teamCount })} options={[{ value: 0, label: t('noTeams') }, ...numbers(2, 3, 4)]} />
       {setup.teamCount > 0 && (
         <>

@@ -1,3 +1,8 @@
+/** A player's turn: one minute by default, three at most. */
+export const ROUND_SECONDS = [60, 120, 180];
+
+export const clock = (seconds: number) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+
 export type Mode = 'describe' | 'act';
 export type Answer = { id: string; correct: boolean };
 export type Team = { name: string; scores: number[] };

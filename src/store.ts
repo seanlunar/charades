@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
-import { finishTurn, type Answer, type Match, type Mode } from './game/match';
+import { ROUND_SECONDS, finishTurn, type Answer, type Match, type Mode } from './game/match';
 import type { WordLang } from './game/words';
 
 export type Settings = { wordLang: WordLang; menuLang: WordLang; sound: boolean; vibration: boolean; tilt: boolean };
@@ -42,7 +42,12 @@ export const useStore = create<State>()(
     }),
     {
       name: 'charades',
-      version: 1,
+      version: 2,
+      // Version 1 also had rounds of 30 and 90 seconds.
+      migrate: (saved) => {
+        const old = saved as Pick<State, 'settings' | 'setup' | 'seen'>;
+        return ROUND_SECONDS.includes(old.setup.seconds) ? old : { ...old, setup: { ...old.setup, seconds: 60 } };
+      },
       storage: createJSONStorage(() => AsyncStorage),
       partialize: ({ settings, setup, seen }) => ({ settings, setup, seen }),
     },

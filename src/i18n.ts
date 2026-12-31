@@ -17,6 +17,7 @@ const TEXT = {
   noAct: ['These words are hard to act, so this deck is describe only.', 'Mawu awa ndi ovuta kuchita, choncho ndi ofotokoza okha.'],
   roundLength: ['Round length', 'Nthawi ya mpikisano'],
   seconds: ['seconds', 'masekondi'],
+  minutes: ['minutes', 'mphindi'],
   teams: ['Teams', 'Magulu'],
   noTeams: ['None', 'Palibe'],
   roundsEach: ['Rounds each', 'Mipikisano ya gulu lililonse'],

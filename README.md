@@ -13,7 +13,25 @@ npm install
 npx expo start
 ```
 
-Scan the QR code with Expo Go on an Android phone on the same Wi-Fi. If Expo Go says it does not support SDK 58, make an installable build instead: `npx eas-cli@latest build --platform android --profile preview` (needs a free Expo account).
+Scan the QR code with Expo Go on an Android phone on the same Wi-Fi. If Expo Go says it does not support SDK 58, make an installable build instead, on Expo or on GitHub.
+
+## Build the APKs on Expo
+
+You need a free [Expo account](https://expo.dev/signup). The first time, sign in and link the project, then commit the change this makes to `app.json`:
+
+```
+npx eas-cli@latest login
+npx eas-cli@latest init
+```
+
+Then build each APK. Expo shows a link and a QR code to install it from:
+
+```
+npx eas-cli@latest build --platform android --profile phones
+npx eas-cli@latest build --platform android --profile older-phones
+```
+
+Let Expo create the signing key when it asks. Its key differs from the GitHub test key, so uninstall a GitHub build before installing an Expo one.
 
 ## Build an APK on GitHub
 
