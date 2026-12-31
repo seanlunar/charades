@@ -7,7 +7,7 @@ const MAX_REST = 30; // how far from upright a resting position may be; below TR
 const UPRIGHT = 28; // close to vertical, so that reading the phone in your hand does not start a round
 const SMOOTHING_MS = 80;
 const STEADY = 5; // degrees the phone may wobble and still count as held still
-const STEADY_MS = 400;
+const STEADY_MS = 250;
 
 /**
  * Turns gravity readings into correct (screen towards the floor) and pass (screen towards the
