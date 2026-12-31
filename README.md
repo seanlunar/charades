@@ -17,21 +17,11 @@ Scan the QR code with Expo Go on an Android phone on the same Wi-Fi. If Expo Go 
 
 ## Build the APKs on Expo
 
-You need a free [Expo account](https://expo.dev/signup). The first time, sign in and link the project, then commit the change this makes to `app.json`:
+1. Open [the project on Expo](https://expo.dev/accounts/seanlunar/projects/charades) and choose **Build from GitHub**.
+2. Pick the `main` branch, Android, and a build profile: `phones` for most phones, or `older-phones` for phones that refuse the first one.
+3. When the build finishes, open its page on the phone and install the APK.
 
-```
-npx eas-cli@latest login
-npx eas-cli@latest init
-```
-
-Then build each APK. Expo shows a link and a QR code to install it from:
-
-```
-npx eas-cli@latest build --platform android --profile phones
-npx eas-cli@latest build --platform android --profile older-phones
-```
-
-Let Expo create the signing key when it asks. Its key differs from the GitHub test key, so uninstall a GitHub build before installing an Expo one.
+These two profiles use the same shared test key as the GitHub builds, so they are for testing only.
 
 ## Build an APK on GitHub
 

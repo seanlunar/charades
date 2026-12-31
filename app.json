@@ -53,6 +53,12 @@
           "imageWidth": 180
         }
       ]
-    ]
+    ],
+    "owner": "seanlunar",
+    "extra": {
+      "eas": {
+        "projectId": "5b6f2c0e-102b-48a3-8114-5b9a429c9554"
+      }
+    }
   }
 }
