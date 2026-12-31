@@ -59,7 +59,7 @@ describe('tilt', () => {
       const d = ready();
       let n = 0;
       for (let i = 0; i < 10; i++) {
-        n += hold(d, i % 2 ? 75 : -75).length;
+        n += hold(d, slump < 0 ? -75 : 75).length; // the same way each time, such as several correct words in a row
         hold(d, slump);
       }
       expect(n).toBe(10);
